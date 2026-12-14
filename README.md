@@ -1,4 +1,5 @@
-## Hi there 👋
+
+![Banner animado](./banner.svg)
 
 <!--
 **Felip3CA/Felip3CA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
