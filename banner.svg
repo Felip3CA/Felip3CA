@@ -1,34 +1,49 @@
 
-<div align="center">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="260" viewBox="0 0 900 260">
 
-  <img src="./banner.svg" width="100%" />
+  <rect width="900" height="260" rx="12" fill="#0d1117"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=E54A65&center=true&vCenter=true&width=435&lines=Desenvolvimento+Web;Python+%26+Backend;Arduino+%26+IoT;Aprendizado+continuo" />
+  <path d="M0 180L140 260H0Z" fill="#901e37"/>
+  <path d="M900 0H760L900 80Z" fill="#901e37"/>
 
-</div>
+  <circle cx="30" cy="30" r="5" fill="#ff4264">
+    <animate attributeName="opacity"
+      values="1;0.2;1" dur="2s"
+      repeatCount="indefinite"/>
+  </circle>
 
-## Sobre mim
+  <text x="45" y="35" fill="#e54a65"
+        font-family="monospace" font-size="14">
+    FELIP3CA // SYSTEM ONLINE
+  </text>
 
-Estudante de Desenvolvimento de Sistemas.
-Interessado em desenvolvimento web, automação
-e integração entre software e hardware.
+  <text x="450" y="115" text-anchor="middle"
+        font-family="monospace" font-size="60"
+        font-weight="bold" fill="#eee7e3">
+    FELIPE
+  </text>
 
-## Tecnologias
+  <text x="450" y="150" text-anchor="middle"
+        font-family="monospace" font-size="19"
+        fill="#e54a65">
+    DESENVOLVIMENTO DE SISTEMAS
+  </text>
 
-<div align="center">
+  <rect x="150" y="175" width="600"
+        height="2" fill="#52202d"/>
 
-<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,mysql,sqlite,arduino,git,github,vscode&theme=dark" />
+  <rect x="150" y="174" width="90"
+        height="4" fill="#ff4264">
+    <animate attributeName="x"
+      values="150;660;150" dur="4s"
+      repeatCount="indefinite"/>
+  </rect>
 
-</div>
+  <text x="450" y="215" text-anchor="middle"
+        font-family="monospace" font-size="17"
+        fill="#eee7e3">
+    CODE. CREATE. CONNECT.
+  </text>
 
-## Projetos em destaque
-
-- SmartPDV | Sistema comercial e IoT
-- Lays Araujo Studio | Plataforma web
-- NFC | Integração física e digital
-
----
-
-<div align="center">
-  <b>CODE. CREATE. CONNECT.</b>
-</div>
+</svg>
